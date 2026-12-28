@@ -74,7 +74,7 @@
   <tr>
     <td width="196" align="center" valign="middle">
       <a href="https://github.com/MT-SUPER-POWER/gemini-pixel-cat">
-        <img src="assets/projects/gemini-pixel-cat.gif" width="168" alt="Gemini Pixel Cat" />
+        <img src="assets/projects/gemini-pixel-cat-preview.gif" width="168" alt="Gemini Pixel Cat" />
       </a>
     </td>
     <td valign="middle">
