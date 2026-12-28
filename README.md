@@ -20,15 +20,15 @@
 
 <table>
   <tr>
-    <td width="210" align="center" valign="middle">
+    <td width="196" align="center" valign="middle">
       <a href="https://github.com/MT-SUPER-POWER/Scopify">
-        <img src="assets/projects/scopify.png" height="104" alt="Scopify" />
+        <img src="assets/projects/scopify.png" height="80" alt="Scopify" />
       </a>
     </td>
     <td valign="middle">
       <a href="https://github.com/MT-SUPER-POWER/Scopify"><strong>Scopify</strong></a>
       &nbsp;<code>Featured</code><br />
-      跨平台桌面音乐播放器，Spotify 设计风格的网易云音乐客户端，涵盖自定义音频引擎、歌词舞台与原生模块集成。<br /><br />
+      跨平台桌面音乐播放器，Spotify 设计风格的网易云音乐客户端，涵盖自定义音频引擎、歌词舞台与原生模块集成。<br />
       <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>Rust</code>
       &nbsp;&nbsp;·&nbsp;&nbsp;
       <a href="https://github.com/MT-SUPER-POWER/Scopify">GitHub</a>
@@ -37,15 +37,15 @@
     </td>
   </tr>
   <tr>
-    <td width="210" align="center" valign="middle">
+    <td width="196" align="center" valign="middle">
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859597404">
-        <img src="assets/projects/sts2-dynamic-cards.gif" width="186" alt="动态卡牌 · STS2 Dynamic Cards" />
+        <img src="assets/projects/sts2-dynamic-cards.gif" width="168" alt="动态卡牌 · STS2 Dynamic Cards" />
       </a>
     </td>
     <td valign="middle">
       <a href="https://github.com/MT-SUPER-POWER/STS2-Dynamic-Cards"><strong>动态卡牌 · STS2 Dynamic Cards</strong></a>
       &nbsp;<code>Steam Workshop</code><br />
-      《杀戮尖塔 2》动态卡牌特效 Mod，让 12 张原版卡牌随战斗状态呈现着色器动效与交互反馈，支持独立开关卡框与卡图动效。<br /><br />
+      《杀戮尖塔 2》动态卡牌特效 Mod，让 12 张原版卡牌随战斗状态呈现着色器动效与交互反馈，支持独立开关卡框与卡图动效。<br />
       <code>C#</code> <code>Godot</code> <code>Shaders</code>
       &nbsp;&nbsp;·&nbsp;&nbsp;
       <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859597404">Steam 创意工坊</a>
@@ -57,89 +57,88 @@
       <a href="https://www.nexusmods.com/slaythespire2/mods/1734">Nexus Mods</a>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <br />
+    <td width="196" align="center" valign="middle">
       <a href="https://github.com/eosglyph/agy-claude-studio">
-        <img src="assets/projects/claude-studio.png" height="96" alt="Claude Studio" />
+        <img src="assets/projects/claude-studio.png" height="80" alt="Claude Studio" />
       </a>
-      <br /><br />
-      <a href="https://github.com/eosglyph/agy-claude-studio"><strong>Claude Studio</strong></a>
-      <br />
-      <sub>与伙伴共建的 Antigravity 原生界面美学插件</sub>
-      <br /><br />
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/eosglyph/agy-claude-studio"><strong>Claude Studio</strong></a><br />
+      与伙伴共建的 Antigravity 原生界面美学与控制室插件，提供纯色配色、毛玻璃质感与右侧控制室。<br />
       <code>Antigravity</code> <code>Plugin</code>
-      <br /><br />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br />
-      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD">
-        <img src="assets/projects/sts2-balance-mod.png" height="96" alt="STS2-Balance-MOD" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD"><strong>STS2-Balance-MOD</strong></a>
-      <br />
-      <sub>杀戮尖塔 2 平衡调整 Mod</sub>
-      <br /><br />
-      <code>C#</code> <code>Godot</code>
-      <br /><br />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br />
-      <a href="https://github.com/MT-SUPER-POWER/skills">
-        <img src="assets/projects/skills.png" height="96" alt="skills" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/MT-SUPER-POWER/skills"><strong>skills</strong></a>
-      <br />
-      <sub>面向 Antigravity / Codex 的 AI Agent 技能集</sub>
-      <br /><br />
-      <code>Agent Skills</code> <code>Plugins</code>
-      <br /><br />
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/eosglyph/agy-claude-studio">GitHub</a>
     </td>
   </tr>
   <tr>
-    <td width="33%" align="center" valign="top">
-      <br />
+    <td width="196" align="center" valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD">
+        <img src="assets/projects/sts2-balance-mod.png" height="80" alt="STS2-Balance-MOD" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD"><strong>STS2-Balance-MOD</strong></a><br />
+      《杀戮尖塔 2》平衡调整 Mod，针对原版卡牌与机制进行数值及体验微调。<br />
+      <code>C#</code> <code>Godot</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="196" align="center" valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/skills">
+        <img src="assets/projects/skills.png" height="80" alt="skills" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/skills"><strong>skills</strong></a><br />
+      面向 Antigravity / Claude Code / Codex 的 AI Agent 技能与多端插件集合。<br />
+      <code>Agent Skills</code> <code>Plugins</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/skills">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="196" align="center" valign="middle">
       <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file">
-        <img src="assets/projects/arknights-mod-shamare.jpg" height="96" alt="Arknights-Mod-Shamare" />
+        <img src="assets/projects/arknights-mod-shamare.jpg" height="80" alt="Arknights-Mod-Shamare" />
       </a>
-      <br /><br />
-      <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file"><strong>Arknights-Mod-Shamare</strong></a>
-      <br />
-      <sub>杀戮尖塔同人 Mod（明日方舟 · 巫恋）</sub>
-      <br /><br />
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file"><strong>Arknights-Mod-Shamare</strong></a><br />
+      《杀戮尖塔》一代同人 Mod（明日方舟 · 巫恋），独立角色卡池与遗物体系维护。<br />
       <code>Java</code> <code>Game Mod</code>
-      <br /><br />
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file">GitHub</a>
     </td>
-    <td width="33%" align="center" valign="top">
-      <br />
+  </tr>
+  <tr>
+    <td width="196" align="center" valign="middle">
       <a href="https://github.com/MT-SUPER-POWER/nes_emulator">
-        <img src="assets/projects/nes-emulator.jpg" height="96" alt="NES Emulator" />
+        <img src="assets/projects/nes-emulator.jpg" height="80" alt="NES Emulator" />
       </a>
-      <br /><br />
-      <a href="https://github.com/MT-SUPER-POWER/nes_emulator"><strong>NES Emulator</strong></a>
-      <br />
-      <sub>基于 Rust 的 NES 模拟器</sub>
-      <br /><br />
-      <code>Rust</code> <code>Emulator</code>
-      <br /><br />
     </td>
-    <td width="33%" align="center" valign="top">
-      <br />
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/nes_emulator"><strong>NES Emulator</strong></a><br />
+      基于 Rust 实现的红白机（NES）模拟器，探索 6502 CPU、PPU 与底层硬件模拟。<br />
+      <code>Rust</code> <code>Emulator</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/nes_emulator">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="196" align="center" valign="middle">
       <a href="https://github.com/ScopifyMusicPlayer/api-enhanced">
-        <img src="assets/projects/netease-api.jpg" height="96" alt="NeteaseCloud API" />
+        <img src="assets/projects/netease-api.jpg" height="80" alt="NeteaseCloud API" />
       </a>
-      <br /><br />
-      <a href="https://github.com/ScopifyMusicPlayer/api-enhanced"><strong>NeteaseCloud API</strong></a>
-      <br />
-      <sub>网易云后台 API（Scopify 特供增强）</sub>
-      <br /><br />
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/ScopifyMusicPlayer/api-enhanced"><strong>NeteaseCloud API</strong></a><br />
+      网易云音乐 Node.js 后台 API 服务（Scopify 特供增强与重构版本）。<br />
       <code>Node.js</code> <code>API</code>
-      <br /><br />
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/ScopifyMusicPlayer/api-enhanced">GitHub</a>
     </td>
   </tr>
 </table>
