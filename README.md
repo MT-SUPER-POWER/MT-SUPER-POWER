@@ -153,11 +153,11 @@
   <thead>
     <tr>
       <th width="36" align="center">#</th>
-      <th width="48" align="center">图标</th>
+      <th width="64" align="center">图标</th>
       <th width="140" align="left">语言</th>
       <th width="150" align="left">定位</th>
       <th align="left">方向</th>
-      <th width="148" align="left">熟练度</th>
+      <th width="156" align="left">熟练度</th>
     </tr>
   </thead>
   <tbody>
@@ -167,7 +167,7 @@
       <td><strong>TypeScript</strong></td>
       <td>全栈 &amp; 桌面端</td>
       <td>Web / Electron / Node.js</td>
-      <td><img src="assets/bars/bar-9.svg" width="88" height="10" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-9-dark.svg" /><img src="assets/bars/bar-9.svg" width="124" height="16" alt="9/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">2</td>
@@ -175,7 +175,7 @@
       <td><strong>Go</strong></td>
       <td>后端服务器</td>
       <td>Gin / Go-Zero 微服务</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">3</td>
@@ -183,7 +183,7 @@
       <td><strong>Rust</strong></td>
       <td>原生模块 &amp; 底层</td>
       <td>NAPI-RS 原生模块 &amp; 模拟器</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">4</td>
@@ -191,7 +191,7 @@
       <td><strong>C#</strong></td>
       <td>游戏 Mod 开发</td>
       <td>杀戮尖塔 2 / Godot 生态</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">5</td>
@@ -199,7 +199,7 @@
       <td><strong>Dart</strong></td>
       <td>跨端移动开发</td>
       <td>Flutter 客户端开发</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">6</td>
@@ -207,7 +207,7 @@
       <td><strong>Kotlin</strong></td>
       <td>JVM / 移动端</td>
       <td>Android &amp; 现代 JVM 开发</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">7</td>
@@ -215,7 +215,7 @@
       <td><strong>Python</strong></td>
       <td>脚本 &amp; 自动化</td>
       <td>部署、运维与效率工具</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">8</td>
@@ -223,7 +223,7 @@
       <td><strong>Java</strong></td>
       <td>游戏开发</td>
       <td>杀戮尖塔一代 Mod 维护</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
   </tbody>
 </table>
@@ -234,11 +234,11 @@
   <thead>
     <tr>
       <th width="36" align="center">#</th>
-      <th width="48" align="center">图标</th>
+      <th width="64" align="center">图标</th>
       <th width="140" align="left">框架</th>
       <th width="150" align="left">定位</th>
       <th align="left">方向</th>
-      <th width="148" align="left">熟练度</th>
+      <th width="156" align="left">熟练度</th>
     </tr>
   </thead>
   <tbody>
@@ -248,7 +248,7 @@
       <td><strong>React</strong></td>
       <td>前端框架</td>
       <td>React 19 / Shadcn UI</td>
-      <td><img src="assets/bars/bar-9.svg" width="88" height="10" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-9-dark.svg" /><img src="assets/bars/bar-9.svg" width="124" height="16" alt="9/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">2</td>
@@ -256,7 +256,7 @@
       <td><strong>Next.js</strong></td>
       <td>全栈 React 框架</td>
       <td>App Router / SSR / Web 应用</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">3</td>
@@ -264,7 +264,7 @@
       <td><strong>Vue</strong></td>
       <td>前端框架</td>
       <td>Vue 3 生态与组件开发</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">4</td>
@@ -272,7 +272,7 @@
       <td><strong>Nuxt</strong></td>
       <td>全栈 Vue 框架</td>
       <td>SSR / Vue 全栈应用开发</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">5</td>
@@ -280,7 +280,7 @@
       <td><strong>TanStack</strong></td>
       <td>前端路由与状态</td>
       <td>TanStack Router / TanStack Query</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">6</td>
@@ -288,7 +288,7 @@
       <td><strong>Electron</strong></td>
       <td>跨平台桌面端</td>
       <td>主进程 / Preload / 原生模块集成</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">7</td>
@@ -296,7 +296,7 @@
       <td><strong>Expo</strong></td>
       <td>跨平台移动端</td>
       <td>React Native 跨端应用开发</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">8</td>
@@ -304,7 +304,7 @@
       <td><strong>Flutter</strong></td>
       <td>跨平台移动端</td>
       <td>Scopify Mobile 客户端</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">9</td>
@@ -312,7 +312,7 @@
       <td><strong>Tailwind CSS</strong></td>
       <td>样式与设计系统</td>
       <td>Tailwind CSS v4 / 主题 Token 体系</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">10</td>
@@ -320,7 +320,7 @@
       <td><strong>UnoCSS</strong></td>
       <td>原子化样式引擎</td>
       <td>按需样式与预设定制</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">11</td>
@@ -328,7 +328,7 @@
       <td><strong>Godot</strong></td>
       <td>游戏引擎</td>
       <td>杀戮尖塔 2 Mod 开发</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
   </tbody>
 </table>
@@ -339,11 +339,11 @@
   <thead>
     <tr>
       <th width="36" align="center">#</th>
-      <th width="48" align="center">图标</th>
+      <th width="64" align="center">图标</th>
       <th width="140" align="left">组件</th>
       <th width="150" align="left">定位</th>
       <th align="left">方向</th>
-      <th width="148" align="left">熟练度</th>
+      <th width="156" align="left">熟练度</th>
     </tr>
   </thead>
   <tbody>
@@ -353,7 +353,7 @@
       <td><strong>Redis</strong></td>
       <td>内存缓存</td>
       <td>高性能数据存储</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">2</td>
@@ -361,7 +361,7 @@
       <td><strong>MySQL</strong></td>
       <td>关系型数据库</td>
       <td>后端持久化存储</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">3</td>
@@ -369,7 +369,7 @@
       <td><strong>PostgreSQL</strong></td>
       <td>关系型数据库</td>
       <td>数据建模 &amp; 存储</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">4</td>
@@ -377,7 +377,7 @@
       <td><strong>RabbitMQ</strong></td>
       <td>消息队列</td>
       <td>异步解耦与削峰填谷</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">5</td>
@@ -385,7 +385,7 @@
       <td><strong>Asynq</strong></td>
       <td>Go 异步任务队列</td>
       <td>基于 Redis 的分布式异步任务调度</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">6</td>
@@ -393,7 +393,7 @@
       <td><strong>ElasticSearch</strong></td>
       <td>搜索 &amp; 分析</td>
       <td>日志分析、文档检索与 Kibana 看板</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">7</td>
@@ -401,7 +401,7 @@
       <td><strong>Kubernetes</strong></td>
       <td>容器编排</td>
       <td>微服务部署 &amp; 运维</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">8</td>
@@ -409,7 +409,7 @@
       <td><strong>Etcd</strong></td>
       <td>分布式配置</td>
       <td>服务注册与发现</td>
-      <td><img src="assets/bars/bar-6.svg" width="88" height="10" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-6-dark.svg" /><img src="assets/bars/bar-6.svg" width="124" height="16" alt="6/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">9</td>
@@ -417,7 +417,7 @@
       <td><strong>Prometheus</strong></td>
       <td>监控 &amp; 时序指标</td>
       <td>指标采集、告警监控与 Grafana 可视化</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">10</td>
@@ -425,7 +425,7 @@
       <td><strong>MinIO</strong></td>
       <td>对象存储 (OSS)</td>
       <td>S3 兼容静态资源与文件存储</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
   </tbody>
 </table>
@@ -436,11 +436,11 @@
   <thead>
     <tr>
       <th width="36" align="center">#</th>
-      <th width="48" align="center">图标</th>
+      <th width="64" align="center">图标</th>
       <th width="140" align="left">工具</th>
       <th width="150" align="left">定位</th>
       <th align="left">方向</th>
-      <th width="148" align="left">熟练度</th>
+      <th width="156" align="left">熟练度</th>
     </tr>
   </thead>
   <tbody>
@@ -450,7 +450,7 @@
       <td><strong>VS Code</strong></td>
       <td>编辑器 / IDE</td>
       <td>日常开发与断点调试</td>
-      <td><img src="assets/bars/bar-9.svg" width="88" height="10" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-9-dark.svg" /><img src="assets/bars/bar-9.svg" width="124" height="16" alt="9/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">2</td>
@@ -458,7 +458,7 @@
       <td><strong>Zed</strong></td>
       <td>高性能编辑器</td>
       <td>轻量 Rust 编辑器与日常编码</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">3</td>
@@ -466,7 +466,7 @@
       <td><strong>Neovim</strong></td>
       <td>终端编辑器</td>
       <td>键盘流配置与快速编辑</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">4</td>
@@ -474,7 +474,7 @@
       <td><strong>DataGrip</strong></td>
       <td>数据库 IDE</td>
       <td>JetBrains 数据库查询与建模调试</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">5</td>
@@ -482,7 +482,7 @@
       <td><strong>Antigravity</strong></td>
       <td>AI 开发工具</td>
       <td>AI Agent 协作开发与插件生态</td>
-      <td><img src="assets/bars/bar-9.svg" width="88" height="10" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-9-dark.svg" /><img src="assets/bars/bar-9.svg" width="124" height="16" alt="9/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">6</td>
@@ -490,7 +490,7 @@
       <td><strong>Codex</strong></td>
       <td>AI 开发工具</td>
       <td>终端 AI 编程与自动化工程</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">7</td>
@@ -498,7 +498,7 @@
       <td><strong>Docker</strong></td>
       <td>容器化工具</td>
       <td>本地联调与环境编排</td>
-      <td><img src="assets/bars/bar-7.svg" width="88" height="10" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-7-dark.svg" /><img src="assets/bars/bar-7.svg" width="124" height="16" alt="7/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">8</td>
@@ -506,7 +506,7 @@
       <td><strong>Git</strong></td>
       <td>版本控制</td>
       <td>多仓协作与工作流管理</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">9</td>
@@ -514,7 +514,7 @@
       <td><strong>Apifox</strong></td>
       <td>API 调试与协作</td>
       <td>接口联调、文档管理与 Mock 测试</td>
-      <td><img src="assets/bars/bar-8.svg" width="88" height="10" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-8-dark.svg" /><img src="assets/bars/bar-8.svg" width="124" height="16" alt="8/10" align="absmiddle" /></picture></td>
     </tr>
     <tr>
       <td align="center">10</td>
@@ -522,7 +522,7 @@
       <td><strong>Clash Verge Rev</strong></td>
       <td>网络代理工具</td>
       <td>跨境开发网络与分流调试必备</td>
-      <td><img src="assets/bars/bar-9.svg" width="88" height="10" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code></td>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bars/bar-9-dark.svg" /><img src="assets/bars/bar-9.svg" width="124" height="16" alt="9/10" align="absmiddle" /></picture></td>
     </tr>
   </tbody>
 </table>
