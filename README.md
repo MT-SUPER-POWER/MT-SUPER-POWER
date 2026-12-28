@@ -71,6 +71,22 @@
       <a href="https://github.com/eosglyph/agy-claude-studio">GitHub</a>
     </td>
   </tr>
+  <tr>
+    <td width="196" align="center" valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/gemini-pixel-cat">
+        <img src="assets/projects/gemini-pixel-cat.gif" width="168" alt="Gemini Pixel Cat" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/gemini-pixel-cat"><strong>Gemini Pixel Cat</strong></a><br />
+      零运行时依赖的紫色像素小猫组件库，内置 19 组动画共 432 帧，提供可独立使用的 Canvas 播放器与 PNG 精灵图集。<br />
+      <code>JavaScript</code> <code>Canvas</code> <code>Pixel Art</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/gemini-pixel-cat">GitHub</a>
+      &nbsp;/&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/gemini-pixel-cat/releases/latest">Releases</a>
+    </td>
+  </tr>
 </table>
 
 ---
