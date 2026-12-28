@@ -1,0 +1,558 @@
+<div align="center">
+  <img src="assets/banner-pixel-shader.gif" alt="MT-SUPER-POWER" width="100%" />
+</div>
+
+<br />
+
+> 计算机爱好者 / 专注于前端、后端开发。热爱开源，喜欢用代码解决实际问题。平时会研究嵌入式、游戏开发，偶尔也会折腾一些有趣的小工具。相信技术能改变世界，也相信好的代码是一种艺术。
+
+<p align="center">
+  <a href="#项目--仓库"><strong>项目 &amp; 仓库</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#技术栈"><strong>技术栈</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#常玩游戏"><strong>常玩游戏</strong></a>
+</p>
+
+---
+
+## 项目 & 仓库
+
+<table>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/Scopify">
+        <img src="assets/projects/scopify.png" height="104" alt="Scopify" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/Scopify"><strong>Scopify</strong></a>
+      &nbsp;<code>Featured</code><br />
+      跨平台桌面音乐播放器，Spotify 设计风格的网易云音乐客户端，涵盖自定义音频引擎、歌词舞台与原生模块集成。<br /><br />
+      <code>Electron</code> <code>React</code> <code>TypeScript</code> <code>Rust</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/Scopify">GitHub</a>
+      &nbsp;/&nbsp;
+      <a href="https://scopify-docs.vercel.app/">Docs</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859597404">
+        <img src="assets/projects/sts2-dynamic-cards.gif" width="186" alt="动态卡牌 · STS2 Dynamic Cards" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Dynamic-Cards"><strong>动态卡牌 · STS2 Dynamic Cards</strong></a>
+      &nbsp;<code>Steam Workshop</code><br />
+      《杀戮尖塔 2》动态卡牌特效 Mod，让 12 张原版卡牌随战斗状态呈现着色器动效与交互反馈，支持独立开关卡框与卡图动效。<br /><br />
+      <code>C#</code> <code>Godot</code> <code>Shaders</code>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3859597404">Steam 创意工坊</a>
+      &nbsp;/&nbsp;
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Dynamic-Cards">GitHub</a>
+      &nbsp;/&nbsp;
+      <a href="https://www.bilibili.com/video/BV1yW2jz9Egf/">B站演示</a>
+      &nbsp;/&nbsp;
+      <a href="https://www.nexusmods.com/slaythespire2/mods/1734">Nexus Mods</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/eosglyph/agy-claude-studio">
+        <img src="assets/projects/claude-studio.png" height="96" alt="Claude Studio" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/eosglyph/agy-claude-studio"><strong>Claude Studio</strong></a>
+      <br />
+      <sub>与伙伴共建的 Antigravity 原生界面美学插件</sub>
+      <br /><br />
+      <code>Antigravity</code> <code>Plugin</code>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD">
+        <img src="assets/projects/sts2-balance-mod.png" height="96" alt="STS2-Balance-MOD" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/MT-SUPER-POWER/STS2-Balance-MOD"><strong>STS2-Balance-MOD</strong></a>
+      <br />
+      <sub>杀戮尖塔 2 平衡调整 Mod</sub>
+      <br /><br />
+      <code>C#</code> <code>Godot</code>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/MT-SUPER-POWER/skills">
+        <img src="assets/projects/skills.png" height="96" alt="skills" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/MT-SUPER-POWER/skills"><strong>skills</strong></a>
+      <br />
+      <sub>面向 Antigravity / Codex 的 AI Agent 技能集</sub>
+      <br /><br />
+      <code>Agent Skills</code> <code>Plugins</code>
+      <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file">
+        <img src="assets/projects/arknights-mod-shamare.jpg" height="96" alt="Arknights-Mod-Shamare" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/KhasAlushird/slay-the-spire-arknights-mod-Shamare?tab=readme-ov-file"><strong>Arknights-Mod-Shamare</strong></a>
+      <br />
+      <sub>杀戮尖塔同人 Mod（明日方舟 · 巫恋）</sub>
+      <br /><br />
+      <code>Java</code> <code>Game Mod</code>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/MT-SUPER-POWER/nes_emulator">
+        <img src="assets/projects/nes-emulator.jpg" height="96" alt="NES Emulator" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/MT-SUPER-POWER/nes_emulator"><strong>NES Emulator</strong></a>
+      <br />
+      <sub>基于 Rust 的 NES 模拟器</sub>
+      <br /><br />
+      <code>Rust</code> <code>Emulator</code>
+      <br /><br />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <a href="https://github.com/ScopifyMusicPlayer/api-enhanced">
+        <img src="assets/projects/netease-api.jpg" height="96" alt="NeteaseCloud API" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/ScopifyMusicPlayer/api-enhanced"><strong>NeteaseCloud API</strong></a>
+      <br />
+      <sub>网易云后台 API（Scopify 特供增强）</sub>
+      <br /><br />
+      <code>Node.js</code> <code>API</code>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 技术栈
+
+<table>
+  <tr>
+    <td width="160"><strong>编程语言</strong></td>
+    <td>
+      <img src="assets/skills/typescript.svg" height="24" alt="TypeScript" title="TypeScript · 9/10" />&nbsp;&nbsp;
+      <img src="assets/skills/go.svg" height="24" alt="Go" title="Go · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/rust.png" height="24" alt="Rust" title="Rust · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/csharp.svg" height="24" alt="C#" title="C# · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/dart.svg" height="24" alt="Dart" title="Dart · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/kotlin.svg" height="24" alt="Kotlin" title="Kotlin · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/python.svg" height="24" alt="Python" title="Python · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/java.svg" height="24" alt="Java" title="Java · 6/10" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>框架 &amp; 生态</strong></td>
+    <td>
+      <img src="assets/skills/react.svg" height="24" alt="React" title="React · 9/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/nextjs-dark.svg" />
+        <img src="assets/skills/nextjs.svg" height="24" alt="Next.js" title="Next.js · 8/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/vue.svg" height="24" alt="Vue" title="Vue · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/nuxt.svg" height="24" alt="Nuxt" title="Nuxt · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/tanstack.png" height="24" alt="TanStack" title="TanStack · 8/10" />&nbsp;&nbsp;
+      <img src="assets/skills/electron.svg" height="24" alt="Electron" title="Electron · 8/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/expo-dark.svg" />
+        <img src="assets/skills/expo.svg" height="24" alt="Expo" title="Expo · 7/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/flutter.svg" height="24" alt="Flutter" title="Flutter · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/tailwindcss.svg" height="24" alt="Tailwind CSS" title="Tailwind CSS · 8/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/unocss-dark.svg" />
+        <img src="assets/skills/unocss.svg" height="24" alt="UnoCSS" title="UnoCSS · 7/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/godot.svg" height="24" alt="Godot" title="Godot · 7/10" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>中间件 &amp; 基础设施</strong></td>
+    <td>
+      <img src="assets/skills/redis.svg" height="24" alt="Redis" title="Redis · 8/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/mysql-dark.svg" />
+        <img src="assets/skills/mysql.svg" height="24" alt="MySQL" title="MySQL · 8/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/postgresql.svg" height="24" alt="PostgreSQL" title="PostgreSQL · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/rabbitmq.svg" height="24" alt="RabbitMQ" title="RabbitMQ · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/asynq.svg" height="24" alt="Asynq" title="Asynq · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/elasticsearch.svg" height="24" alt="ElasticSearch" title="ElasticSearch · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/kubernetes.svg" height="24" alt="Kubernetes" title="Kubernetes · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/etcd.png" height="24" alt="Etcd" title="Etcd · 6/10" />&nbsp;&nbsp;
+      <img src="assets/skills/prometheus.svg" height="24" alt="Prometheus" title="Prometheus · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/minio.svg" height="24" alt="MinIO" title="MinIO · 7/10" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>开发工具</strong></td>
+    <td>
+      <img src="assets/skills/vscode.svg" height="24" alt="VS Code" title="VS Code · 9/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/zed-dark.svg" />
+        <img src="assets/skills/zed.svg" height="24" alt="Zed" title="Zed · 8/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/neovim.svg" height="24" alt="Neovim" title="Neovim · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/datagrip.svg" height="24" alt="DataGrip" title="DataGrip · 8/10" />&nbsp;&nbsp;
+      <img src="assets/skills/antigravity.svg" height="24" alt="Antigravity" title="Antigravity · 9/10" />&nbsp;&nbsp;
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/skills/codex-dark.svg" />
+        <img src="assets/skills/codex.svg" height="24" alt="Codex" title="Codex · 8/10" />
+      </picture>&nbsp;&nbsp;
+      <img src="assets/skills/docker.svg" height="24" alt="Docker" title="Docker · 7/10" />&nbsp;&nbsp;
+      <img src="assets/skills/git.svg" height="24" alt="Git" title="Git · 8/10" />&nbsp;&nbsp;
+      <img src="assets/skills/apifox.png" height="24" alt="Apifox" title="Apifox · 8/10" />&nbsp;&nbsp;
+      <img src="assets/skills/clash-verge-rev.png" height="24" alt="Clash Verge Rev" title="Clash Verge Rev · 9/10" />
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>展开完整技能明细与熟练度（39 项）</strong></summary>
+
+### 编程语言
+
+| # | 语言 | 定位 | 方向 | 熟练度 |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | <img src="assets/skills/typescript.svg" height="16" align="absmiddle" /> **TypeScript** | 全栈 & 桌面端 | Web / Electron / Node.js | `█████████░` 9/10 |
+| 2 | <img src="assets/skills/go.svg" height="16" align="absmiddle" /> **Go** | 后端服务器 | Gin / Go-Zero 微服务 | `███████░░░` 7/10 |
+| 3 | <img src="assets/skills/rust.png" height="16" align="absmiddle" /> **Rust** | 原生模块 & 底层 | NAPI-RS 原生模块 & 模拟器 | `██████░░░░` 6/10 |
+| 4 | <img src="assets/skills/csharp.svg" height="16" align="absmiddle" /> **C#** | 游戏 Mod 开发 | 杀戮尖塔 2 / Godot 生态 | `███████░░░` 7/10 |
+| 5 | <img src="assets/skills/dart.svg" height="16" align="absmiddle" /> **Dart** | 跨端移动开发 | Flutter 客户端开发 | `███████░░░` 7/10 |
+| 6 | <img src="assets/skills/kotlin.svg" height="16" align="absmiddle" /> **Kotlin** | JVM / 移动端 | Android & 现代 JVM 开发 | `██████░░░░` 6/10 |
+| 7 | <img src="assets/skills/python.svg" height="16" align="absmiddle" /> **Python** | 脚本 & 自动化 | 部署、运维与效率工具 | `██████░░░░` 6/10 |
+| 8 | <img src="assets/skills/java.svg" height="16" align="absmiddle" /> **Java** | 游戏开发 | 杀戮尖塔一代 Mod 维护 | `██████░░░░` 6/10 |
+
+### 框架 & 生态
+
+| # | 框架 | 定位 | 方向 | 熟练度 |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | <img src="assets/skills/react.svg" height="16" align="absmiddle" /> **React** | 前端框架 | React 19 / Shadcn UI | `█████████░` 9/10 |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nextjs-dark.svg" /><img src="assets/skills/nextjs.svg" height="16" align="absmiddle" /></picture> **Next.js** | 全栈 React 框架 | App Router / SSR / Web 应用 | `████████░░` 8/10 |
+| 3 | <img src="assets/skills/vue.svg" height="16" align="absmiddle" /> **Vue** | 前端框架 | Vue 3 生态与组件开发 | `███████░░░` 7/10 |
+| 4 | <img src="assets/skills/nuxt.svg" height="16" align="absmiddle" /> **Nuxt** | 全栈 Vue 框架 | SSR / Vue 全栈应用开发 | `███████░░░` 7/10 |
+| 5 | <img src="assets/skills/tanstack.png" height="16" align="absmiddle" /> **TanStack** | 前端路由与状态 | TanStack Router / TanStack Query | `████████░░` 8/10 |
+| 6 | <img src="assets/skills/electron.svg" height="16" align="absmiddle" /> **Electron** | 跨平台桌面端 | 主进程 / Preload / 原生模块集成 | `████████░░` 8/10 |
+| 7 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/expo-dark.svg" /><img src="assets/skills/expo.svg" height="16" align="absmiddle" /></picture> **Expo** | 跨平台移动端 | React Native 跨端应用开发 | `███████░░░` 7/10 |
+| 8 | <img src="assets/skills/flutter.svg" height="16" align="absmiddle" /> **Flutter** | 跨平台移动端 | Scopify Mobile 客户端 | `███████░░░` 7/10 |
+| 9 | <img src="assets/skills/tailwindcss.svg" height="16" align="absmiddle" /> **Tailwind CSS** | 样式与设计系统 | Tailwind CSS v4 / 主题 Token 体系 | `████████░░` 8/10 |
+| 10 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/unocss-dark.svg" /><img src="assets/skills/unocss.svg" height="16" align="absmiddle" /></picture> **UnoCSS** | 原子化样式引擎 | 按需样式与预设定制 | `███████░░░` 7/10 |
+| 11 | <img src="assets/skills/godot.svg" height="16" align="absmiddle" /> **Godot** | 游戏引擎 | 杀戮尖塔 2 Mod 开发 | `███████░░░` 7/10 |
+
+### 中间件 & 基础设施
+
+| # | 组件 | 定位 | 方向 | 熟练度 |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | <img src="assets/skills/redis.svg" height="16" align="absmiddle" /> **Redis** | 内存缓存 | 高性能数据存储 | `████████░░` 8/10 |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/mysql-dark.svg" /><img src="assets/skills/mysql.svg" height="16" align="absmiddle" /></picture> **MySQL** | 关系型数据库 | 后端持久化存储 | `████████░░` 8/10 |
+| 3 | <img src="assets/skills/postgresql.svg" height="16" align="absmiddle" /> **PostgreSQL** | 关系型数据库 | 数据建模 & 存储 | `██████░░░░` 6/10 |
+| 4 | <img src="assets/skills/rabbitmq.svg" height="16" align="absmiddle" /> **RabbitMQ** | 消息队列 | 异步解耦与削峰填谷 | `███████░░░` 7/10 |
+| 5 | <img src="assets/skills/asynq.svg" height="16" align="absmiddle" /> **Asynq** | Go 异步任务队列 | 基于 Redis 的分布式异步任务调度 | `███████░░░` 7/10 |
+| 6 | <img src="assets/skills/elasticsearch.svg" height="16" align="absmiddle" /> **ElasticSearch** | 搜索 & 分析 | 日志分析、文档检索与 Kibana 看板 | `██████░░░░` 6/10 |
+| 7 | <img src="assets/skills/kubernetes.svg" height="16" align="absmiddle" /> **Kubernetes** | 容器编排 | 微服务部署 & 运维 | `███████░░░` 7/10 |
+| 8 | <img src="assets/skills/etcd.png" height="16" align="absmiddle" /> **Etcd** | 分布式配置 | 服务注册与发现 | `██████░░░░` 6/10 |
+| 9 | <img src="assets/skills/prometheus.svg" height="16" align="absmiddle" /> **Prometheus** | 监控 & 时序指标 | 指标采集、告警监控与 Grafana 可视化 | `███████░░░` 7/10 |
+| 10 | <img src="assets/skills/minio.svg" height="16" align="absmiddle" /> **MinIO** | 对象存储 (OSS) | S3 兼容静态资源与文件存储 | `███████░░░` 7/10 |
+
+### 开发工具
+
+| # | 工具 | 定位 | 方向 | 熟练度 |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | <img src="assets/skills/vscode.svg" height="16" align="absmiddle" /> **VS Code** | 编辑器 / IDE | 日常开发与断点调试 | `█████████░` 9/10 |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/zed-dark.svg" /><img src="assets/skills/zed.svg" height="16" align="absmiddle" /></picture> **Zed** | 高性能编辑器 | 轻量 Rust 编辑器与日常编码 | `████████░░` 8/10 |
+| 3 | <img src="assets/skills/neovim.svg" height="16" align="absmiddle" /> **Neovim** | 终端编辑器 | 键盘流配置与快速编辑 | `███████░░░` 7/10 |
+| 4 | <img src="assets/skills/datagrip.svg" height="16" align="absmiddle" /> **DataGrip** | 数据库 IDE | JetBrains 数据库查询与建模调试 | `████████░░` 8/10 |
+| 5 | <img src="assets/skills/antigravity.svg" height="16" align="absmiddle" /> **Antigravity** | AI 开发工具 | AI Agent 协作开发与插件生态 | `█████████░` 9/10 |
+| 6 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/codex-dark.svg" /><img src="assets/skills/codex.svg" height="16" align="absmiddle" /></picture> **Codex** | AI 开发工具 | 终端 AI 编程与自动化工程 | `████████░░` 8/10 |
+| 7 | <img src="assets/skills/docker.svg" height="16" align="absmiddle" /> **Docker** | 容器化工具 | 本地联调与环境编排 | `███████░░░` 7/10 |
+| 8 | <img src="assets/skills/git.svg" height="16" align="absmiddle" /> **Git** | 版本控制 | 多仓协作与工作流管理 | `████████░░` 8/10 |
+| 9 | <img src="assets/skills/apifox.png" height="16" align="absmiddle" /> **Apifox** | API 调试与协作 | 接口联调、文档管理与 Mock 测试 | `████████░░` 8/10 |
+| 10 | <img src="assets/skills/clash-verge-rev.png" height="16" align="absmiddle" /> **Clash Verge Rev** | 网络代理工具 | 跨境开发网络与分流调试必备 | `█████████░` 9/10 |
+
+</details>
+
+---
+
+## 常玩游戏
+
+<sub>共收录 <strong>38</strong> 款常玩与喜爱作品：肉鸽 (5) · 任天堂 &amp; 冒险 (11) · 动作 &amp; RPG (7) · 沙盒生存 (6) · Galgame &amp; 推理 (9)</sub>
+
+<br />
+
+<details open>
+  <summary><strong>肉鸽 · Roguelike（5）</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/2868840/Slay_the_Spire_2/"><img src="assets/games/slay-the-spire-2.jpg" width="136" alt="杀戮尖塔 2" /></a><br />
+        <strong>杀戮尖塔 2</strong><br />
+        <sub>卡牌构筑肉鸽 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/646570/Slay_the_Spire/"><img src="assets/games/slay-the-spire.jpg" width="136" alt="杀戮尖塔" /></a><br />
+        <strong>杀戮尖塔</strong><br />
+        <sub>经典卡牌构筑肉鸽 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/588650/Dead_Cells/"><img src="assets/games/dead-cells.jpg" width="136" alt="死亡细胞" /></a><br />
+        <strong>死亡细胞</strong><br />
+        <sub>横版动作肉鸽 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/632360/Risk_of_Rain_2/"><img src="assets/games/risk-of-rain-2.jpg" width="136" alt="雨中冒险 2" /></a><br />
+        <strong>雨中冒险 2</strong><br />
+        <sub>3D 联机肉鸽射击 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/"><img src="assets/games/binding-of-isaac.jpg" width="136" alt="以撒的结合：重生" /></a><br />
+        <strong>以撒的结合：重生</strong><br />
+        <sub>经典弹幕地牢肉鸽 · Steam</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><strong>任天堂 &amp; 冒险 · Nintendo &amp; Adventure（11）</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/breath-of-the-wild/"><img src="assets/games/zelda-botw.jpg" width="136" alt="塞尔达传说：旷野之息" /></a><br />
+        <strong>旷野之息</strong><br />
+        <sub>开放世界动作冒险 · Switch</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/tears-of-the-kingdom/"><img src="assets/games/zelda-totk.jpg" width="136" alt="塞尔达传说：王国之泪" /></a><br />
+        <strong>王国之泪</strong><br />
+        <sub>海拉鲁空陆地底续作 · Switch</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/"><img src="assets/games/zelda-oot.jpg" width="136" alt="塞尔达传说：时之笛" /></a><br />
+        <strong>时之笛</strong><br />
+        <sub>3D 动作冒险里程碑 · N64</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/"><img src="assets/games/zelda-oot-ns2.jpg" width="136" alt="塞尔达传说：时之笛（重制版）" /></a><br />
+        <strong>时之笛（重制版）</strong><br />
+        <sub>Switch 2 完全重制版</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/"><img src="assets/games/zelda-mm.jpg" width="136" alt="塞尔达传说：姆吉拉的假面" /></a><br />
+        <strong>姆吉拉的假面</strong><br />
+        <sub>三日轮回暗黑童话 · N64</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/"><img src="assets/games/zelda-tp.jpg" width="136" alt="塞尔达传说：黄昏公主" /></a><br />
+        <strong>黄昏公主</strong><br />
+        <sub>光影交错的史诗冒险 · Wii</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.zelda.com/"><img src="assets/games/zelda-ss.jpg" width="136" alt="塞尔达传说：御天之剑" /></a><br />
+        <strong>御天之剑</strong><br />
+        <sub>大师之剑起源物语 · Switch</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-switch/"><img src="assets/games/xenoblade-2.jpg" width="136" alt="异度神剑 2" /></a><br />
+        <strong>异度神剑 2</strong><br />
+        <sub>云海之上的王道 JRPG · Switch</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.nintendo.com/us/store/products/super-mario-odyssey-switch/"><img src="assets/games/mario-odyssey.jpg" width="136" alt="超级马力欧：奥德赛" /></a><br />
+        <strong>超级马力欧：奥德赛</strong><br />
+        <sub>3D 箱庭平台跳跃巅峰 · Switch</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.nintendo.com/us/store/products/pokemon-sword-switch/"><img src="assets/games/pokemon-sword.jpg" width="136" alt="宝可梦 剑" /></a><br />
+        <strong>宝可梦 剑</strong><br />
+        <sub>伽勒尔地区极巨化冒险 · Switch</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.nintendo.com/us/store/products/pokemon-shield-switch/"><img src="assets/games/pokemon-shield.jpg" width="136" alt="宝可梦 盾" /></a><br />
+        <strong>宝可梦 盾</strong><br />
+        <sub>伽勒尔地区极巨化冒险 · Switch</sub>
+      </td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><strong>动作 &amp; RPG · Action &amp; RPG（7）</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/367520/Hollow_Knight/"><img src="assets/games/hollow-knight.jpg" width="136" alt="空洞骑士" /></a><br />
+        <strong>空洞骑士</strong><br />
+        <sub>圣巢地底银河恶魔城 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"><img src="assets/games/hollow-knight-silksong.jpg" width="136" alt="空洞骑士：丝之歌" /></a><br />
+        <strong>空洞骑士：丝之歌</strong><br />
+        <sub>大黄蜂的纺络冒险 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/2358720/Black_Myth_Wukong/"><img src="assets/games/black-myth-wukong.jpg" width="136" alt="黑神话：悟空" /></a><br />
+        <strong>黑神话：悟空</strong><br />
+        <sub>东方神话动作 RPG · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/"><img src="assets/games/witcher-3.jpg" width="136" alt="巫师 3：狂猎" /></a><br />
+        <strong>巫师 3：狂猎</strong><br />
+        <sub>暗黑奇幻开放世界 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/2001120/Split_Fiction/"><img src="assets/games/split-fiction.jpg" width="136" alt="双影奇境" /></a><br />
+        <strong>双影奇境</strong><br />
+        <sub>双人合作科幻奇幻冒险 · Steam</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/1971650/OCTOPATH_TRAVELER_II/"><img src="assets/games/octopath-traveler-2.jpg" width="136" alt="八方旅人 2" /></a><br />
+        <strong>八方旅人 2</strong><br />
+        <sub>HD-2D 像素风 JRPG · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/"><img src="assets/games/skyrim.jpg" width="136" alt="上古卷轴 5：天际" /></a><br />
+        <strong>上古卷轴 5：天际</strong><br />
+        <sub>高自由度开放世界史诗 · Steam</sub>
+      </td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><strong>沙盒生存 · Sandbox &amp; Survival（6）</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://www.minecraft.net/"><img src="assets/games/minecraft.jpg" width="136" alt="Minecraft" /></a><br />
+        <strong>Minecraft</strong><br />
+        <sub>无限可能的方块沙盒 · PC</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/413150/Stardew_Valley/"><img src="assets/games/stardew-valley.jpg" width="136" alt="星露谷物语" /></a><br />
+        <strong>星露谷物语</strong><br />
+        <sub>像素田园牧场生活 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/"><img src="assets/games/dave-the-diver.jpg" width="136" alt="潜水员戴夫" /></a><br />
+        <strong>潜水员戴夫</strong><br />
+        <sub>蓝洞捕鱼与寿司店经营 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/219740/Dont_Starve/"><img src="assets/games/dont-starve.jpg" width="136" alt="饥荒" /></a><br />
+        <strong>饥荒</strong><br />
+        <sub>哥特手绘荒野求生 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/3241660/REPO/"><img src="assets/games/repo.jpg" width="136" alt="R.E.P.O." /></a><br />
+        <strong>R.E.P.O.</strong><br />
+        <sub>多人物理恐怖搜刮生存 · Steam</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/414700/Outlast_2/"><img src="assets/games/outlast-2.jpg" width="136" alt="逃生 2" /></a><br />
+        <strong>逃生 2</strong><br />
+        <sub>第一人称心理恐怖生存 · Steam</sub>
+      </td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+      <td width="20%"></td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><strong>Galgame &amp; 推理 · Visual Novel（9）</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/324160/CLANNAD/"><img src="assets/games/clannad.jpg" width="136" alt="CLANNAD" /></a><br />
+        <strong>CLANNAD</strong><br />
+        <sub>Key 社催泪视觉小说巅峰 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/1144400/SenrenBanka/"><img src="assets/games/senren-banka.jpg" width="136" alt="千恋＊万花" /></a><br />
+        <strong>千恋＊万花</strong><br />
+        <sub>柚子社和风恋爱物语 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/888790/Sabbat_of_the_Witch/"><img src="assets/games/sabbat-of-the-witch.jpg" width="136" alt="魔女的夜宴" /></a><br />
+        <strong>魔女的夜宴</strong><br />
+        <sub>柚子社校园奇幻恋爱 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/1829980/Caf_Stella_and_the_Reapers_Butterflies/"><img src="assets/games/cafe-stella.jpg" width="136" alt="星光咖啡馆与死神之蝶" /></a><br />
+        <strong>星光咖啡馆与死神之蝶</strong><br />
+        <sub>柚子社奇幻咖啡馆物语 · Steam</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/2674700/AngelicChaos_REBOOT/"><img src="assets/games/angelic-chaos-reboot.jpg" width="136" alt="天使☆嚣嚣 RE-BOOT!" /></a><br />
+        <strong>天使☆嚣嚣 RE-BOOT!</strong><br />
+        <sub>柚子社异世界校园恋爱 · Steam</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center" valign="top">
+        <a href="https://vndb.org/v19182"><img src="assets/games/mangekyou-4.jpg" width="136" alt="美少女万华镜 -罪与罚的少女-" /></a><br />
+        <strong>美少女万华镜 4</strong><br />
+        <sub>罪与罚的少女 · PC</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://vndb.org/v27057"><img src="assets/games/mangekyou-5.jpg" width="136" alt="美少女万华镜 -理与迷宫的少女-" /></a><br />
+        <strong>美少女万华镜 5</strong><br />
+        <sub>理与迷宫的少女 · PC</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://vndb.org/v44184"><img src="assets/games/mangekyou-yuki.jpg" width="136" alt="美少女万华镜异闻 雪女" /></a><br />
+        <strong>美少女万华镜异闻 雪女</strong><br />
+        <sub>雪山奇谭外传 · PC</sub>
+      </td>
+      <td width="20%" align="center" valign="top">
+        <a href="https://store.steampowered.com/app/787480/Phoenix_Wright_Ace_Attorney_Trilogy/"><img src="assets/games/ace-attorney-123.jpg" width="136" alt="逆转裁判 123 成步堂精选集" /></a><br />
+        <strong>逆转裁判 123</strong><br />
+        <sub>经典法庭辩论推理合集 · Steam</sub>
+      </td>
+      <td width="20%"></td>
+    </tr>
+  </table>
+</details>
