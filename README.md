@@ -235,60 +235,60 @@
 
 | # | 语言 | 定位 | 方向 | 熟练度 |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | <img src="assets/skills/typescript.svg" height="16" align="absmiddle" /> **TypeScript** | 全栈 & 桌面端 | Web / Electron / Node.js | `█████████░` 9/10 |
-| 2 | <img src="assets/skills/go.svg" height="16" align="absmiddle" /> **Go** | 后端服务器 | Gin / Go-Zero 微服务 | `███████░░░` 7/10 |
-| 3 | <img src="assets/skills/rust.png" height="16" align="absmiddle" /> **Rust** | 原生模块 & 底层 | NAPI-RS 原生模块 & 模拟器 | `██████░░░░` 6/10 |
-| 4 | <img src="assets/skills/csharp.svg" height="16" align="absmiddle" /> **C#** | 游戏 Mod 开发 | 杀戮尖塔 2 / Godot 生态 | `███████░░░` 7/10 |
-| 5 | <img src="assets/skills/dart.svg" height="16" align="absmiddle" /> **Dart** | 跨端移动开发 | Flutter 客户端开发 | `███████░░░` 7/10 |
-| 6 | <img src="assets/skills/kotlin.svg" height="16" align="absmiddle" /> **Kotlin** | JVM / 移动端 | Android & 现代 JVM 开发 | `██████░░░░` 6/10 |
-| 7 | <img src="assets/skills/python.svg" height="16" align="absmiddle" /> **Python** | 脚本 & 自动化 | 部署、运维与效率工具 | `██████░░░░` 6/10 |
-| 8 | <img src="assets/skills/java.svg" height="16" align="absmiddle" /> **Java** | 游戏开发 | 杀戮尖塔一代 Mod 维护 | `██████░░░░` 6/10 |
+| 1 | <img src="assets/skills/typescript.svg" height="16" align="absmiddle" />&nbsp;**TypeScript** | 全栈 & 桌面端 | Web / Electron / Node.js | <img src="assets/bars/bar-9.svg" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code> |
+| 2 | <img src="assets/skills/go.svg" height="16" align="absmiddle" />&nbsp;**Go** | 后端服务器 | Gin / Go-Zero 微服务 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 3 | <img src="assets/skills/rust.png" height="16" align="absmiddle" />&nbsp;**Rust** | 原生模块 & 底层 | NAPI-RS 原生模块 & 模拟器 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 4 | <img src="assets/skills/csharp.svg" height="16" align="absmiddle" />&nbsp;**C#** | 游戏 Mod 开发 | 杀戮尖塔 2 / Godot 生态 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 5 | <img src="assets/skills/dart.svg" height="16" align="absmiddle" />&nbsp;**Dart** | 跨端移动开发 | Flutter 客户端开发 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 6 | <img src="assets/skills/kotlin.svg" height="16" align="absmiddle" />&nbsp;**Kotlin** | JVM / 移动端 | Android & 现代 JVM 开发 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 7 | <img src="assets/skills/python.svg" height="16" align="absmiddle" />&nbsp;**Python** | 脚本 & 自动化 | 部署、运维与效率工具 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 8 | <img src="assets/skills/java.svg" height="16" align="absmiddle" />&nbsp;**Java** | 游戏开发 | 杀戮尖塔一代 Mod 维护 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
 
 ### 框架 & 生态
 
 | # | 框架 | 定位 | 方向 | 熟练度 |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | <img src="assets/skills/react.svg" height="16" align="absmiddle" /> **React** | 前端框架 | React 19 / Shadcn UI | `█████████░` 9/10 |
-| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nextjs-dark.svg" /><img src="assets/skills/nextjs.svg" height="16" align="absmiddle" /></picture> **Next.js** | 全栈 React 框架 | App Router / SSR / Web 应用 | `████████░░` 8/10 |
-| 3 | <img src="assets/skills/vue.svg" height="16" align="absmiddle" /> **Vue** | 前端框架 | Vue 3 生态与组件开发 | `███████░░░` 7/10 |
-| 4 | <img src="assets/skills/nuxt.svg" height="16" align="absmiddle" /> **Nuxt** | 全栈 Vue 框架 | SSR / Vue 全栈应用开发 | `███████░░░` 7/10 |
-| 5 | <img src="assets/skills/tanstack.png" height="16" align="absmiddle" /> **TanStack** | 前端路由与状态 | TanStack Router / TanStack Query | `████████░░` 8/10 |
-| 6 | <img src="assets/skills/electron.svg" height="16" align="absmiddle" /> **Electron** | 跨平台桌面端 | 主进程 / Preload / 原生模块集成 | `████████░░` 8/10 |
-| 7 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/expo-dark.svg" /><img src="assets/skills/expo.svg" height="16" align="absmiddle" /></picture> **Expo** | 跨平台移动端 | React Native 跨端应用开发 | `███████░░░` 7/10 |
-| 8 | <img src="assets/skills/flutter.svg" height="16" align="absmiddle" /> **Flutter** | 跨平台移动端 | Scopify Mobile 客户端 | `███████░░░` 7/10 |
-| 9 | <img src="assets/skills/tailwindcss.svg" height="16" align="absmiddle" /> **Tailwind CSS** | 样式与设计系统 | Tailwind CSS v4 / 主题 Token 体系 | `████████░░` 8/10 |
-| 10 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/unocss-dark.svg" /><img src="assets/skills/unocss.svg" height="16" align="absmiddle" /></picture> **UnoCSS** | 原子化样式引擎 | 按需样式与预设定制 | `███████░░░` 7/10 |
-| 11 | <img src="assets/skills/godot.svg" height="16" align="absmiddle" /> **Godot** | 游戏引擎 | 杀戮尖塔 2 Mod 开发 | `███████░░░` 7/10 |
+| 1 | <img src="assets/skills/react.svg" height="16" align="absmiddle" />&nbsp;**React** | 前端框架 | React 19 / Shadcn UI | <img src="assets/bars/bar-9.svg" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code> |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/nextjs-dark.svg" /><img src="assets/skills/nextjs.svg" height="16" align="absmiddle" /></picture>&nbsp;**Next.js** | 全栈 React 框架 | App Router / SSR / Web 应用 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 3 | <img src="assets/skills/vue.svg" height="16" align="absmiddle" />&nbsp;**Vue** | 前端框架 | Vue 3 生态与组件开发 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 4 | <img src="assets/skills/nuxt.svg" height="16" align="absmiddle" />&nbsp;**Nuxt** | 全栈 Vue 框架 | SSR / Vue 全栈应用开发 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 5 | <img src="assets/skills/tanstack.png" height="16" align="absmiddle" />&nbsp;**TanStack** | 前端路由与状态 | TanStack Router / TanStack Query | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 6 | <img src="assets/skills/electron.svg" height="16" align="absmiddle" />&nbsp;**Electron** | 跨平台桌面端 | 主进程 / Preload / 原生模块集成 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 7 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/expo-dark.svg" /><img src="assets/skills/expo.svg" height="16" align="absmiddle" /></picture>&nbsp;**Expo** | 跨平台移动端 | React Native 跨端应用开发 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 8 | <img src="assets/skills/flutter.svg" height="16" align="absmiddle" />&nbsp;**Flutter** | 跨平台移动端 | Scopify Mobile 客户端 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 9 | <img src="assets/skills/tailwindcss.svg" height="16" align="absmiddle" />&nbsp;**Tailwind CSS** | 样式与设计系统 | Tailwind CSS v4 / 主题 Token 体系 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 10 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/unocss-dark.svg" /><img src="assets/skills/unocss.svg" height="16" align="absmiddle" /></picture>&nbsp;**UnoCSS** | 原子化样式引擎 | 按需样式与预设定制 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 11 | <img src="assets/skills/godot.svg" height="16" align="absmiddle" />&nbsp;**Godot** | 游戏引擎 | 杀戮尖塔 2 Mod 开发 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
 
 ### 中间件 & 基础设施
 
 | # | 组件 | 定位 | 方向 | 熟练度 |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | <img src="assets/skills/redis.svg" height="16" align="absmiddle" /> **Redis** | 内存缓存 | 高性能数据存储 | `████████░░` 8/10 |
-| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/mysql-dark.svg" /><img src="assets/skills/mysql.svg" height="16" align="absmiddle" /></picture> **MySQL** | 关系型数据库 | 后端持久化存储 | `████████░░` 8/10 |
-| 3 | <img src="assets/skills/postgresql.svg" height="16" align="absmiddle" /> **PostgreSQL** | 关系型数据库 | 数据建模 & 存储 | `██████░░░░` 6/10 |
-| 4 | <img src="assets/skills/rabbitmq.svg" height="16" align="absmiddle" /> **RabbitMQ** | 消息队列 | 异步解耦与削峰填谷 | `███████░░░` 7/10 |
-| 5 | <img src="assets/skills/asynq.svg" height="16" align="absmiddle" /> **Asynq** | Go 异步任务队列 | 基于 Redis 的分布式异步任务调度 | `███████░░░` 7/10 |
-| 6 | <img src="assets/skills/elasticsearch.svg" height="16" align="absmiddle" /> **ElasticSearch** | 搜索 & 分析 | 日志分析、文档检索与 Kibana 看板 | `██████░░░░` 6/10 |
-| 7 | <img src="assets/skills/kubernetes.svg" height="16" align="absmiddle" /> **Kubernetes** | 容器编排 | 微服务部署 & 运维 | `███████░░░` 7/10 |
-| 8 | <img src="assets/skills/etcd.png" height="16" align="absmiddle" /> **Etcd** | 分布式配置 | 服务注册与发现 | `██████░░░░` 6/10 |
-| 9 | <img src="assets/skills/prometheus.svg" height="16" align="absmiddle" /> **Prometheus** | 监控 & 时序指标 | 指标采集、告警监控与 Grafana 可视化 | `███████░░░` 7/10 |
-| 10 | <img src="assets/skills/minio.svg" height="16" align="absmiddle" /> **MinIO** | 对象存储 (OSS) | S3 兼容静态资源与文件存储 | `███████░░░` 7/10 |
+| 1 | <img src="assets/skills/redis.svg" height="16" align="absmiddle" />&nbsp;**Redis** | 内存缓存 | 高性能数据存储 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/mysql-dark.svg" /><img src="assets/skills/mysql.svg" height="16" align="absmiddle" /></picture>&nbsp;**MySQL** | 关系型数据库 | 后端持久化存储 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 3 | <img src="assets/skills/postgresql.svg" height="16" align="absmiddle" />&nbsp;**PostgreSQL** | 关系型数据库 | 数据建模 & 存储 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 4 | <img src="assets/skills/rabbitmq.svg" height="16" align="absmiddle" />&nbsp;**RabbitMQ** | 消息队列 | 异步解耦与削峰填谷 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 5 | <img src="assets/skills/asynq.svg" height="16" align="absmiddle" />&nbsp;**Asynq** | Go 异步任务队列 | 基于 Redis 的分布式异步任务调度 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 6 | <img src="assets/skills/elasticsearch.svg" height="16" align="absmiddle" />&nbsp;**ElasticSearch** | 搜索 & 分析 | 日志分析、文档检索与 Kibana 看板 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 7 | <img src="assets/skills/kubernetes.svg" height="16" align="absmiddle" />&nbsp;**Kubernetes** | 容器编排 | 微服务部署 & 运维 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 8 | <img src="assets/skills/etcd.png" height="16" align="absmiddle" />&nbsp;**Etcd** | 分布式配置 | 服务注册与发现 | <img src="assets/bars/bar-6.svg" alt="6/10" align="absmiddle" />&nbsp;<code>6/10</code> |
+| 9 | <img src="assets/skills/prometheus.svg" height="16" align="absmiddle" />&nbsp;**Prometheus** | 监控 & 时序指标 | 指标采集、告警监控与 Grafana 可视化 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 10 | <img src="assets/skills/minio.svg" height="16" align="absmiddle" />&nbsp;**MinIO** | 对象存储 (OSS) | S3 兼容静态资源与文件存储 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
 
 ### 开发工具
 
 | # | 工具 | 定位 | 方向 | 熟练度 |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | <img src="assets/skills/vscode.svg" height="16" align="absmiddle" /> **VS Code** | 编辑器 / IDE | 日常开发与断点调试 | `█████████░` 9/10 |
-| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/zed-dark.svg" /><img src="assets/skills/zed.svg" height="16" align="absmiddle" /></picture> **Zed** | 高性能编辑器 | 轻量 Rust 编辑器与日常编码 | `████████░░` 8/10 |
-| 3 | <img src="assets/skills/neovim.svg" height="16" align="absmiddle" /> **Neovim** | 终端编辑器 | 键盘流配置与快速编辑 | `███████░░░` 7/10 |
-| 4 | <img src="assets/skills/datagrip.svg" height="16" align="absmiddle" /> **DataGrip** | 数据库 IDE | JetBrains 数据库查询与建模调试 | `████████░░` 8/10 |
-| 5 | <img src="assets/skills/antigravity.svg" height="16" align="absmiddle" /> **Antigravity** | AI 开发工具 | AI Agent 协作开发与插件生态 | `█████████░` 9/10 |
-| 6 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/codex-dark.svg" /><img src="assets/skills/codex.svg" height="16" align="absmiddle" /></picture> **Codex** | AI 开发工具 | 终端 AI 编程与自动化工程 | `████████░░` 8/10 |
-| 7 | <img src="assets/skills/docker.svg" height="16" align="absmiddle" /> **Docker** | 容器化工具 | 本地联调与环境编排 | `███████░░░` 7/10 |
-| 8 | <img src="assets/skills/git.svg" height="16" align="absmiddle" /> **Git** | 版本控制 | 多仓协作与工作流管理 | `████████░░` 8/10 |
-| 9 | <img src="assets/skills/apifox.png" height="16" align="absmiddle" /> **Apifox** | API 调试与协作 | 接口联调、文档管理与 Mock 测试 | `████████░░` 8/10 |
-| 10 | <img src="assets/skills/clash-verge-rev.png" height="16" align="absmiddle" /> **Clash Verge Rev** | 网络代理工具 | 跨境开发网络与分流调试必备 | `█████████░` 9/10 |
+| 1 | <img src="assets/skills/vscode.svg" height="16" align="absmiddle" />&nbsp;**VS Code** | 编辑器 / IDE | 日常开发与断点调试 | <img src="assets/bars/bar-9.svg" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code> |
+| 2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/zed-dark.svg" /><img src="assets/skills/zed.svg" height="16" align="absmiddle" /></picture>&nbsp;**Zed** | 高性能编辑器 | 轻量 Rust 编辑器与日常编码 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 3 | <img src="assets/skills/neovim.svg" height="16" align="absmiddle" />&nbsp;**Neovim** | 终端编辑器 | 键盘流配置与快速编辑 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 4 | <img src="assets/skills/datagrip.svg" height="16" align="absmiddle" />&nbsp;**DataGrip** | 数据库 IDE | JetBrains 数据库查询与建模调试 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 5 | <img src="assets/skills/antigravity.svg" height="16" align="absmiddle" />&nbsp;**Antigravity** | AI 开发工具 | AI Agent 协作开发与插件生态 | <img src="assets/bars/bar-9.svg" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code> |
+| 6 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills/codex-dark.svg" /><img src="assets/skills/codex.svg" height="16" align="absmiddle" /></picture>&nbsp;**Codex** | AI 开发工具 | 终端 AI 编程与自动化工程 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 7 | <img src="assets/skills/docker.svg" height="16" align="absmiddle" />&nbsp;**Docker** | 容器化工具 | 本地联调与环境编排 | <img src="assets/bars/bar-7.svg" alt="7/10" align="absmiddle" />&nbsp;<code>7/10</code> |
+| 8 | <img src="assets/skills/git.svg" height="16" align="absmiddle" />&nbsp;**Git** | 版本控制 | 多仓协作与工作流管理 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 9 | <img src="assets/skills/apifox.png" height="16" align="absmiddle" />&nbsp;**Apifox** | API 调试与协作 | 接口联调、文档管理与 Mock 测试 | <img src="assets/bars/bar-8.svg" alt="8/10" align="absmiddle" />&nbsp;<code>8/10</code> |
+| 10 | <img src="assets/skills/clash-verge-rev.png" height="16" align="absmiddle" />&nbsp;**Clash Verge Rev** | 网络代理工具 | 跨境开发网络与分流调试必备 | <img src="assets/bars/bar-9.svg" alt="9/10" align="absmiddle" />&nbsp;<code>9/10</code> |
 
 </details>
 
